@@ -3,6 +3,7 @@
 ## Progress This Week
 
 - 10% sample test
+- Claude was very expensive. Caching is opt-in on Claude, possibly it? Thinking is also default.
 
 ## Blockers & Challenges
 
