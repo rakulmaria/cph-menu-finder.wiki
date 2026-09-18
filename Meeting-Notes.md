@@ -1,0 +1,102 @@
+# 14-09-2026
+
+## Progress This Week
+
+- Prompt Engineering
+- Manual runs: 20 restaurants. overall results (3 tries, 2 models)
+  - correct: ~0.7%
+  - suboptimal: ~0.08%
+  - incorrect: ~0.22
+  - overall, claude did better at finding correct results while copilot has more incorrect results and no suboptimal
+- Considering TDD instead of trial and error? but it costs
+  - `promptfoo` and `deepeval`
+
+## Blockers & Challenges
+
+- 
+
+## Questions for Supervisor
+
+1. Writing from research project, how much to re-use?
+2. My goal is to hand-in pre-christmas, is that doable
+
+## Next Steps & Action Items
+
+- Try to see if we can get menu information in structured JSON from the menu links we have now
+- Dishes or ingredient level?
+- LLM Gateway: run it for 400 restaurants -- 3 models
+
+---
+
+*Notes from meeting:*
+
+---
+
+
+# 09-09-2026
+
+## Progress This Week
+
+- Worked on a bit of prompt engineering + reading up on the topic
+- Collected data using my prompt, and using the mini-box
+- Used [AI Models Directory](https://llmgateway.io/models?view=table&filters=1&webSearch=true&vision=true&sortField=provider&sortDir=asc&category=reasoning) to figure out what LLMs to choose
+- Read article about flavour networks
+- [What's on the menu? project](https://clickhouse.com/docs/get-started/sample-datasets/menus)
+
+## Blockers & Challenges
+
+- I really need a plan with some deadlines
+- Since menu data is so unavailable, thinking about just building a platform where we can systematically collect it
+  - Have restaurants upload images of their current menu
+- How to evaluate LLMs response? When do I know that a menu is correct or not?
+- Already hit API usage limit. Managed to get from 5 models, wanted 7
+
+## Questions for Supervisor
+
+1. How can I know how "well" LLM's respond?
+2. "Inter-annotator agreement" such as Krippendorff’s Alpha ?
+3. why is prompt repeated N times? is it to see if responses are the same or to check for hallucination or what?
+4. Maybe it would be better to just ask for getting the data in the same structured format? Because right now I just get a link to a possible menu, which can be HTML PDF JPG etc., and getting it from there to structured is a complicated process
+5. 
+
+## Next Steps & Action Items
+
+- Pick one model and use it, or two
+- next week: settle on prompt
+- try for all of CPH
+- C40s: https://www.c40.org/ 
+- data ready in 1 month!
+
+1. Extract the menu and save it
+2. Extract ingredients from the menus
+3. Use two models, have them do the same work, see if they agree
+
+- Avoid japanese, chinese and arabic restaurants. Focus on european / USA
+
+---
+
+*Notes from meeting:*
+
+---
+
+# XX-09-2026
+
+## Progress This Week
+
+- 
+
+## Blockers & Challenges
+
+- 
+
+## Questions for Supervisor
+
+1. 
+
+## Next Steps & Action Items
+
+---
+
+*Notes from meeting:*
+
+---
