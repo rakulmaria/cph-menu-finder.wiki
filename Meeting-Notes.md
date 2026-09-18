@@ -2,7 +2,7 @@
 
 ## Progress This Week
 
-- 
+- 10% sample test
 
 ## Blockers & Challenges
 
