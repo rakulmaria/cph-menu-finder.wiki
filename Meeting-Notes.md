@@ -1,3 +1,25 @@
+# 21-09-2026
+
+## Progress This Week
+
+- 
+
+## Blockers & Challenges
+
+- 
+
+## Questions for Supervisor
+
+1. 
+
+## Next Steps & Action Items
+
+---
+
+*Notes from meeting:*
+
+---
+
 # 14-09-2026
 
 ## Progress This Week
