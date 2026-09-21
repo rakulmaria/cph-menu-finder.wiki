@@ -4,6 +4,10 @@
 
 - 10% sample test
 - Claude was very expensive. Caching is opt-in on Claude, possibly it? Thinking is also default.
+- Tested Claude with explicit caching, ~50% cheaper (46%)
+- `hasFoundMenu`
+  - Agreement matrix: ~75% agreement
+  - Fleiss' kappa: 0.538 (moderate agreement = 0.41 - 0.6)
 
 ## Blockers & Challenges
 
