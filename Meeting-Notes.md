@@ -8,6 +8,10 @@
 - `hasFoundMenu`
   - Agreement matrix: ~75% agreement
   - Fleiss' kappa: 0.538 (moderate agreement = 0.41 - 0.6)
+- Not sure how to do text normalisation
+  - `thefuzz` package: string comparisons using levenshtein distance: https://en.wikipedia.org/wiki/Levenshtein_distance
+  - using regex before to remove https:// and www. etc.
+  - what else?
 
 ## Blockers & Challenges
 
