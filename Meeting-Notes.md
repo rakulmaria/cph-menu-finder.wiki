@@ -1,3 +1,37 @@
+# 30-09-2026
+
+## Progress This Week
+
+- manual inspection of 10% sample test
+- i think we should run it with gpt terra and/or luna
+    - for example, do luna first and if not found menu, try terra
+  - luna pricing: 2.83$ on 10% = 28$
+    - (luna-5.6 0.2$ in 1.2$ out -- while luna-6 is 50% less)
+  - terra pricing: 8.53$ on 10% = 85$
+    - (2$ in 12$ out)
+
+
+## Blockers & Challenges
+
+- 25% disagreement between the GPT models, leaves us with roughly 1000 restaurants to manually inspect
+- Idea: use crowdsourcing annotation for inspecting these 1000 restaurants?
+  - i'd build the crowdsourcing platform myself and distribute it
+
+## Questions for Supervisor
+
+1. 
+
+## Next Steps & Action Items
+
+- Remove unwanted restaurants before prompting next time (see cleaning notebook)
+- 
+
+---
+
+*Notes from meeting:*
+
+---
+
 # 21-09-2026
 
 ## Progress This Week
@@ -23,9 +57,23 @@
 
 ## Next Steps & Action Items
 
+- do some data cleaning, remove non-restaurant types from the data
+- manually inspect 100 restaurants
+- inspect where models agree and disagree regarding restaurant type and/or price
+
 ---
 
 *Notes from meeting:*
+
+- figure out what restaurants are highly unplausible to predict
+- maybe take only restaurant_types = restaurant (discard kebabplaces, low-end pizza places, gas stations etc.)
+- look at restaurant types and non restaurant types
+- 100 restaurants
+- disable thinking, enable caching
+- where do the models agree on types
+- take a step back and do some data cleaning
+- agree rate vs. restaurant type and/or price
+- michele's students name: Lasse Buschmann Alsbirk
 
 ---
 
