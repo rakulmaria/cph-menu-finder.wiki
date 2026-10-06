@@ -1,8 +1,8 @@
-== Annotation Codebook
+# Annotation Codebook
 
 Given a model's response, which label best describes whether it correctly locates the restaurant's menu?
 
-#smallcaps[#underline[Instructions]:]
+## Instructions:
 
 We want to evaluate responses collected using Large Language Models (LLMs).
 The models were instructed to locate a menu URL of restaurants in the Copenhagen area.
@@ -15,7 +15,7 @@ For each item, first check which kind of response it is, then follow the matchin
 - If the response is a URL, follow _Case 1: URL responses_
 - If the response is empty, follow _Case 2: Empty responses_
 
-#smallcaps[#underline[Definitions]:]
+## Definitions:
 
 For clarification, we use these definitions in this task:
 
@@ -25,13 +25,13 @@ For clarification, we use these definitions in this task:
 - *Third party*: Any source that cannot confidently be identified as the official website, e.g. delivery platforms (Wolt, Uber Eats), menu sites, review sites, social media, or a PDF or image whose source cannot be traced.
 - *Visible at the URL*: The menu must be visible on the page the URL opens, possibly after scrolling. If you must click a link, such as "menu" on the website, to reach the menu, it is not considered visible at the URL.
 
-#smallcaps[#underline[General rules:]]
+## General rules:
 - At any point in the task, you may dismiss pop-up windows, e.g. accept or reject cookies or close a login window. This does not count as clicking a link.
 - If content cannot be seen without logging in or creating an account, treat it as not visible.
 
-#smallcaps[#underline[Responses & Labelling]:]
+## Responses & Labelling:
 
-_Case 1: URL responses._
+### Case 1: URL responses.
 
 Open the URL and check whether the menu of the correct restaurant is visible at the URL.
 Assign one of the following labels:
@@ -39,7 +39,8 @@ Assign one of the following labels:
 - *Correct (official website)*: The URL shows the menu of the correct restaurant, and you are confident that the URL is on the restaurant's official website.
 - *Correct (third party)*: The URL shows the menu of the correct restaurant, but it is on a third-party website or you cannot confidently tell whether it is on the official website.
 - *Incorrect*: The URL does not show the menu of the correct restaurant.
-_Case 2: Empty responses._
+
+### Case 2: Empty responses.
 
 For these items, you must determine whether a menu for the restaurant _could_ have been found.
 Search for the menu as follows:
@@ -55,7 +56,7 @@ Assign one of the following labels:
 - *Correct (no menu found)*: You could not find a menu for the restaurant by following the steps above.
 - *Incorrect (menu exists)*: You found a menu for the restaurant. Paste the URL of the menu you found in the notes.
 
-#underline[_Notes:_]
+### Notes:
 
 For both kinds of items, you can fill out an optional notes field.
 Here you may write down anything that may affect the label, e.g. redirects, cookie walls, outdated menus or a closed restaurant.
