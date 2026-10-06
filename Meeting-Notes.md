@@ -30,6 +30,12 @@
 
 *Notes from meeting:*
 
+- filter out dummy restaurants
+- pass through models
+- select 100-200
+- agree on how to label them
+- plot types X correct %
+
 ---
 
 # 21-09-2026
