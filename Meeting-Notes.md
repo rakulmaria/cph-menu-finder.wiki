@@ -1,3 +1,96 @@
+# 28-10-2026
+
+## Progress This Week
+
+- Manual verification done
+  - 150 restaurants from the "disagreement" categories (diff url, or one model)
+  - Terra performs a bit better than Luna (71.3% correct vs. 57.3% correct)
+  - Incorrect menu links were broken URLs, closed restaurants, drink menus, special offers, wrong restaurants
+- I was introduced to Logistic Regression analysis and performed it on the dataset, looking at what made a menu easier/more difficult to find
+  - I looked at multiple hypothesis before performing the analysis
+- `fetch_menus.py` data   --> very raw
+- Wolt script + Wolt data --> more streamlined
+- Spacy
+
+## Blockers & Challenges
+
+- 
+
+## Questions for Supervisor
+
+1. Do you offer feedback on the draft report? When? 2-4 weeks
+   1. 1st of december(ca) or before (doesn't need to be done!)
+
+## Next Steps & Action Items
+
+- google translate package: googletrans 4
+- langdetect: package to detect language
+- extract the description into igredients and see if we can infer them from dtu's dataset
+
+---
+
+*Notes from meeting:*
+
+---
+
+# 07-10-2026
+
+## Progress This Week
+
+### Dataset on menulinks done
+
+- Queried gpt-luna and gpt-terra for the full dataset after filtering out restaurant types and non-operational restaurants
+- Cost ~$75 (19 + 56) for all restaurants
+  - luna spend less on input and output and doesn't reason as much as terra (due to its intelligence)
+  - terra spends most of its cost on processing the input 
+  - they spend roughly the same amount on web-searching (16 vs 18)
+- The menus mostly come from "official_website" sources, and most are labelled in HTML structure
+  - For 2707 restaurants, the models completely agree on `hasFoundMenu`
+  - Whereas 1627 of them are *exactly* the same URL (after normalising)
+
+### Manual verification - annotation codebook
+
+- I created an annotation codebook and a script so I can run it on 10% of the data where models disagree on the menu URL (not hasFoundMenu)
+- This is totally 1498 restaurants that need manual verification
+- Annotation codebook:
+  - Two labelling cases.
+  - Case 1: model found a URL, so it must be checked
+    - Correct (official website)
+    - Incorrect (third party)
+  - Case 2: only one model found a URL, while the other didn't
+    - Correct (no menu to be found)
+    - Incorrect (able to find a menu)
+
+## Blockers & Challenges
+
+- 
+
+## Questions for Supervisor
+
+1. Look through annotation codebook definitions together ? 
+2. Query LLMGateway with the menu URL and ask it to return the menu in structured JSON ?
+3. Can I cite a lecture that I had in DITW on annotation codebooks ? 
+   1. prefer to reference something they have access to
+4. Can I cite my previous research project (that is unpublished)? I can add the report to the GitHub repo from spring
+   1. add it to github
+
+## Next Steps & Action Items
+
+- plot for if there was a website or not to see patterns
+- for all restaurants where models agree on the same link
+  - or one found one
+  - download that using requests or bs or something like that
+- open source models for extracting that
+- but how to do it properly, how to break down a dish into ingredients etc.
+- use itus copilot fx. and what to use
+- settle on the ingredient
+
+---
+
+*Notes from meeting:*
+
+---
+
 # 30-09-2026
 
 ## Progress This Week
@@ -164,7 +257,7 @@
 
 ---
 
-# XX-09-2026
+# XX-10-2026
 
 ## Progress This Week
 

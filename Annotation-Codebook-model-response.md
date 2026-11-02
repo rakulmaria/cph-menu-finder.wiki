@@ -26,6 +26,7 @@ For clarification, we use these definitions in this task:
 - *Visible at the URL*: The menu must be visible on the page the URL opens, possibly after scrolling. If you must click a link, such as "menu" on the website, to reach the menu, it is not considered visible at the URL.
 
 ## General rules:
+
 - At any point in the task, you may dismiss pop-up windows, e.g. accept or reject cookies or close a login window. This does not count as clicking a link.
 - If content cannot be seen without logging in or creating an account, treat it as not visible.
 
