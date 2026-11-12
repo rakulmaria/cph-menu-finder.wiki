@@ -1,3 +1,140 @@
+# 11-11-2026
+
+## Progress This Week
+
+- i did the annotation of ingredients, stopped at 49 (incl. 50)
+  - [1087 / 13556] where 625 were considered ingredients
+- writing report, introduction + background
+- i started to look at building a network of the verified ingredients, using networkx library
+  - nodes = ingredients
+  - edges = how often the ingredients are paired together in dishes
+  - cheese -> tomato
+
+## Blockers & Challenges
+
+- I found out that what I did violates wolts terms of use. How do I go about that?
+  - "13.6 The user will not (...) (vi) collect, use, copy, or transfer any information obtained from the Wolt Service without the consent of Wolt; (vii) use bots or other automated methods to use the Wolt Service; (...) (x) access the Wolt Service except through the interfaces expressly provided by Wolt, such as the Wolt App and Wolt Website."
+  - in principle no need to make the data public
+
+## Questions for Supervisor
+
+1. 
+
+## Next Steps & Action Items
+
+- Extracting backbones: https://www.michelecoscia.com/?page_id=287 
+- Betweenness and centrality 
+- Ratings 
+- Price range
+
+---
+
+*Notes from meeting:*
+
+---
+
+
+# 04-11-2026
+
+## Progress This Week
+
+- annotation of ingredients
+  - from raw to ingredient
+  - normalise (lower, strip, remove dots)
+    - remove non-food stuff
+      - drinks, juice, smoothie, lemonade, kaffe
+      - dip, crust dip, dyppelse
+  - an ingredient is an ingredient if it can be part of a recipe
+  - use spacy to lemmatise the document
+    - remove stop words (og, i, ved), punctuation, space
+    - keeping nouns
+  - build the data model (see image)
+  - annotation, from most appeared ingredient to least appeared ingredient.
+    - [762/13556] coverage 85.0%
+    - 468 ingredients (294 non ingredients)
+    - where to stop ?
+      - continue for a bit, end up on a nice number (X)
+      - end on 49 (til og med 50)
+
+## Blockers & Challenges
+
+- i did the langdetect for a sample of vesterbro but spotted that it also makes mistake
+- didn't do it again because it takes a looong time and does it even add value ?
+  - discard
+
+## Questions for Supervisor
+
+1. 
+
+## Next Steps & Action Items
+
+- main findings
+  - finding the backbone of the network
+    - desserts?
+    - main dishes? fx
+    - the venue type
+    - areas, vesterbro, nørrebro, amager
+  - more annotation on the type, jordbær -> fruit
+- pipeline for extracting the data
+- what would be an interesting finding?
+- prices?
+- location?
+- cuisine?
+- with number of ingredients?
+- how expensive is a restaurant vs. how often it appears ?
+  - betweenness: how central is the ingredient
+
+- extract the ingredients for each things and look into the network
+- annotate a bit more, end on a nice number
+  
+- understand ingredients across restaurants in copenhagen
+  - this is the stepping stone to that
+
+---
+
+*Notes from meeting:*
+
+Data Model (code):
+
+```
+// Use DBML to define your database structure
+// Docs: https://dbml.dbdiagram.io/docs
+
+Table venues {
+  wolt_id string [pk] 
+  name string
+  slug string
+  address string
+  lat float
+  lon float
+}
+
+Table items {
+  item_id string [primary key]
+  wolt_id string [ref: > venues.wolt_id]
+  venue string
+  category string
+  item string
+  description string
+  price_dkk float
+}
+
+Table item_ingredients {
+  item_id string [ref: > items.item_id]
+  ingredient_raw string [ref: > ingredients.ingredient_raw]
+  description_raw string
+}
+
+Table ingredients {
+  ingredient_raw string [pk]
+  n int
+  ingredient_verified string
+  is_ingredient bool
+}
+```
+
+---
+
 # 28-10-2026
 
 ## Progress This Week
@@ -257,7 +394,7 @@
 
 ---
 
-# XX-10-2026
+# XX-11-2026
 
 ## Progress This Week
 
