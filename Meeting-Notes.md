@@ -1,3 +1,29 @@
+
+# XX-11-2026
+
+## Progress This Week
+
+- 
+
+## Blockers & Challenges
+
+- 
+
+## Questions for Supervisor
+
+1. how to select the threshold for the backbone?
+2. overwhelming to structure the report
+   1. two tracks: the llm stuff we did in the beginning and the wolt track
+3. not sure how to structure it the best way, but maybe it is okay and then i get feedback from you after you read it? i feel like it is quite messy and all over the place and i am not sure how to narrow it down / simplify it. like what to drop and what to not drop.
+
+## Next Steps & Action Items
+
+---
+
+*Notes from meeting:*
+
+---
+
 # 11-11-2026
 
 ## Progress This Week
@@ -30,6 +56,56 @@
 ---
 
 *Notes from meeting:*
+
+data model code.
+```mermaid
+// Use DBML to define your database structure
+// Docs: https://dbml.dbdiagram.io/docs
+
+Table venues {
+  wolt_id string [pk] 
+  name string
+  slug string
+  address string
+  lat float
+  lon float
+  cuisine string
+  tags string
+  price_range int
+  rating float
+  rating_volume float
+  short_description string
+}
+
+Table items {
+  item_id string [primary key]
+  wolt_id string [ref: > venues.wolt_id]
+  venue string
+  category string
+  item string
+  description string
+  price_dkk float
+}
+
+Table item_ingredients {
+  item_id string [ref: > items.item_id]
+  ingredient_raw string [ref: > ingredients.ingredient_raw]
+  description_raw string
+}
+
+Table ingredients {
+  ingredient_raw string [pk]
+  n int
+  ingredient_verified string
+  is_ingredient bool
+}
+
+Table ingredients_categories {
+  ingredient_verified string [ref: - ingredients.ingredient_verified]
+  category string
+}
+```
+
 
 ---
 

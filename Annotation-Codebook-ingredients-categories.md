@@ -6,7 +6,7 @@ Given a verified ingredient, what main category can it be labelled into?
 
 We want to label ingredients to their corresponding categories based on some specific, pre-defined categories.
 
-The annotation is done with `annotate_ingredient_categories.py`, which writes your decision to one new column of `ingredients_verified.csv`: `category`
+The annotation is done with `annotate_ingredient_categories.py`, which writes your decision to one new column of `categories.csv`: `category`
 
 ## General rules:
 
