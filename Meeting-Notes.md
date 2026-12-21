@@ -1,9 +1,11 @@
-
-# XX-11-2026
+# 02-12-2026
 
 ## Progress This Week
 
-- 
+- Backbone
+- Closeness + Betweenness
+  - Closeness: most ingredients are equally far away from each other (from 9 to 4 steps, median 5)
+- Discussion: Price ranges vs. Cuisine type, but most restaurants just fall into a solid 2
 
 ## Blockers & Challenges
 
@@ -11,16 +13,78 @@
 
 ## Questions for Supervisor
 
-1. how to select the threshold for the backbone?
-2. overwhelming to structure the report
-   1. two tracks: the llm stuff we did in the beginning and the wolt track
-3. not sure how to structure it the best way, but maybe it is okay and then i get feedback from you after you read it? i feel like it is quite messy and all over the place and i am not sure how to narrow it down / simplify it. like what to drop and what to not drop.
+1. How to interpret betweeenness measures
+   1. Look at the top & bottom
+   2. Low Degree and High Betweenness
+   3. How often a ingredient is mentioned in menus (%) vs. its betweenness
 
 ## Next Steps & Action Items
+
+- Types of cuisines vs. neighborhoods
 
 ---
 
 *Notes from meeting:*
+
+- Get an overview of what to add to the story
+- What do we leave out using Wolt data vs what is on google maps
+  - Coverage 
+    - Based on price range
+    - Restaurant types
+    - Regions
+  - How bias is Wolt compared to the rest? How is it limited?
+- The LLM is a finding in itself
+- Figure for the reader to get an overview of my journey, will help the text with a visualization since my path was non-traditional
+- ? What The Ingredient?: <description of the title> 
+- 8th to the 30th
+
+---
+
+# 18-11-2026
+
+## Progress This Week
+
+- NC backboning, reading article and trying to understand it
+- playing around with different thresholds of the backbone
+- writing
+  
+## Blockers & Challenges
+
+- 
+
+## Questions for Supervisor
+
+1. how to select the threshold for the backbone?
+   1. it is okay to get lower coverage and cut nodes
+2. overwhelming to structure the report
+   1. two tracks: the llm stuff we did in the beginning and the wolt track
+   2. not sure how to structure it the best way, but maybe it is okay and then i get feedback from you after you read it? i feel like it is quite messy and all over the place and i am not sure how to narrow it down / simplify it. like what to drop and what to not drop.
+3. How to interpret Cohens kappa
+4. Network Analysis: how much am I expected to know. I've only had basic graph theory so I am learning this on-the-go. Am I expected to know the underlying math of NC backboning fx.
+
+## Next Steps & Action Items
+
+- Louvain can do overlapping communities, which is a shortcoming 
+  - we don't care about overlapping communities
+- find centrality in the network: what are the most central nodes
+  - betweenness is a form of centrality
+  - closeness 
+- cheap / expensive
+- high / low rated
+- category
+- neighbourhoods (?)
+- look at cuisines and see missing ingredients
+- plots:
+  - c1, c2, c3, c4 and most interesting ingredient top 5/10 ingredients in cuisines
+  - ratings and expensiveness
+  - no. of recipes and no. of ingredients, similar to plot D
+
+---
+
+*Notes from meeting:*
+
+- overall: 
+- not above 50 pages (!)
 
 ---
 
